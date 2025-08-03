@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GJ Studio Photobooth</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="main-layout">
+        <div class="sample-gallery">
+            <h3>📸 Sample Strips</h3>
+            <div class="sample-images">
+                <div class="sample-item">
+                    <img src="img/photobooth-strip-1754241088460.png" alt="Sample Strip 1" class="sample-image">
+                </div>
+                <div class="sample-item">
+                    <img src="img/photobooth-strip-1754241255897.png" alt="Sample Strip 2" class="sample-image">
+                </div>
+            </div>
+        </div>
+        
+        <div class="container">
+            <div class="video-section"><h1 class="heading">GJ PhotoBooth Studio</h1>
+            
+            <div class="template-selection">
+            <h3>Choose Your Template</h3>
+            <div class="template-options">
+                <div class="template-option" data-template="classic">
+                    <div class="template-preview classic-preview"></div>
+                    <span>Classic</span>
+                </div>
+                <div class="template-option" data-template="vintage">
+                    <div class="template-preview vintage-preview"></div>
+                    <span>Vintage</span>
+                </div>
+                <div class="template-option custom" data-template="custom">
+                    <div class="template-preview custom-preview">
+                        <span>+</span>
+                    </div>
+                    <span>Custom</span>
+                    <input type="file" id="template-upload" accept="image/*" style="display: none;">
+                </div>
+            </div>
+        </div>
+        
+        <video id="video" autoplay></video>
+       
+        <div class="video-controls">
+            <button id="filter-toggle" class="filter-btn">
+                🎨 Black & White
+            </button> 
+             <button id="capture" class="button"> Take Photo</button>
+        </div>
+    </div>
+            
+        
+        <canvas id="canvas"></canvas>
+        <div id="strip-container" class="strip-container"></div>
+        <div id="gallery"></div>
+        </div>
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>
